@@ -6,7 +6,7 @@ This project is mostly for me playing around with assembly and raylib, nothing b
 
 *Showcase*
 
-[[file:.assets/show.mp4][Video showcasing the raylib fasm demo]]
+[[file:.assets/show.gif][Video showcasing the raylib fasm demo]]
 
 ** Building
 
