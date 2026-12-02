@@ -1,0 +1,24 @@
+* raylib-fasm playground
+
+This project is mostly for me playing around with assembly and raylib, nothing big.
+
+-----
+
+*Showcase*
+
+[[file:.assets/show.mp4][Video showcasing the raylib fasm demo]]
+
+** Building
+
+Make sure you have  [[https://flatassembler.net/][fasm]] installed on your system.
+
+- Manually
+#+begin_src sh
+  fasm main.asm
+  ld -o main main.o -dynamic-linker /lib64/ld-linux-x86-64.so.2  -lc -L. -lraylib -lm -lX11
+#+end_src
+
+- Using [[https://github.com/casey/just][just]] to build
+#+begin_src sh
+just
+#+end_src
